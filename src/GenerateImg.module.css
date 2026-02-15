@@ -1,0 +1,35 @@
+.imgContainer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.imgContainer > img {
+  max-width: 550px;
+  width: 75%;
+}
+
+.text {
+  font-size: 2rem;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.overlayTopText {
+  top: 10px;
+}
+
+.overlayBottomText {
+  bottom: 10px;
+}
+
+.imgContainer > span {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}

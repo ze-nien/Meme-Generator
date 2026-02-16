@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./TextInput.module.css";
-const TextInput = ({ topText, bottomText, changeText }) => {
+const TextInput = ({ generateImgBtn, topText, bottomText, changeText }) => {
   return (
     <div className={styles.container}>
       <div className={styles.textInputGroup}>
@@ -25,7 +25,7 @@ const TextInput = ({ topText, bottomText, changeText }) => {
           />
         </div>
       </div>
-      <button>Get a new meme image</button>
+      <button onClick={generateImgBtn}>Get a new meme image</button>
     </div>
   );
 };
